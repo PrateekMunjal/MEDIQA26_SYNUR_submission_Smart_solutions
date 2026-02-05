@@ -1,0 +1,8 @@
+*.log
+*.pkl
+
+*.ipynb
+*.jsonl
+mediqa_results*/
+
+*.json
